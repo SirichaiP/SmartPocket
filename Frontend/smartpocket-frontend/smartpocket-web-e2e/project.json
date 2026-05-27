@@ -1,0 +1,9 @@
+{
+  "name": "smartpocket-web-e2e",
+  "$schema": "../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "smartpocket-web-e2e/src",
+  "implicitDependencies": ["smartpocket-web"],
+  "// targets": "to see all targets run: nx show project smartpocket-web-e2e --web",
+  "targets": {}
+}
