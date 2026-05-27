@@ -1,0 +1,15 @@
+
+# .NET
+bin/
+obj/
+
+# Angular
+node_modules/
+.angular/
+dist/
+
+# VS
+.vs/
+
+# ENV
+.env
